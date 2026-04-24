@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #0B0F14;
+    color: #E2E8F0;
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(34, 211, 238, 0.3);
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.6);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(34, 211, 238, 0.12);
+    border-radius: 12px;
+  }
+
+  .glass-panel:hover {
+    border-color: rgba(34, 211, 238, 0.25);
+  }
+
+  .neon-text-cyan {
+    color: #22D3EE;
+    text-shadow: 0 0 8px rgba(34, 211, 238, 0.4);
+  }
+
+  .neon-text-green {
+    color: #4ADE80;
+    text-shadow: 0 0 8px rgba(74, 222, 128, 0.4);
+  }
+
+  .neon-text-amber {
+    color: #F59E0B;
+    text-shadow: 0 0 8px rgba(245, 158, 11, 0.4);
+  }
+
+  .neon-text-rose {
+    color: #F43F5E;
+    text-shadow: 0 0 8px rgba(244, 63, 94, 0.4);
+  }
+
+  .mono {
+    font-family: "JetBrains Mono", "Fira Mono", monospace;
+  }
+
+  .label-xs {
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #64748B;
+  }
+}
+
+@layer utilities {
+  .grid-dashboard {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+}
